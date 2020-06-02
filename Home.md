@@ -20,19 +20,10 @@ In order to be able to test my timer, I used a Stream<int> periodic function tha
 
 ## Implementation
 
-I’ve implemented this task using two methods: states & stateful widgets and BLoC with stateless widgets.
+I’ve implemented this task using two methods: states & stateful widgets and [BLoC with stateless widgets](https://github.com/basmagamil/uduria_connected_car_bloc).
 
 ### 1. With states:
 I had three states: speed, duration1 (from 10 km/h to 30 km/h) and duration2 (from 30 km/h to 10 km/h)
 
 ### 2. With BLoC:
-**A. Event:**
-
-CarEvent has two modes: 
-
-- CarEventStarted: Once the application starts this is the event that is added, when this is the current event raised we start listening to the position stream from the geolocator plugin, and then raise the CarEventChanged.
-- CarEventChanged: When this is the event raised we update our CarState.
-
-**B. State:**
-
-Our CarState consists of position, duration1 (from 10 km/h to 30 km/h) and duration2 (from 30 km/h to 10 km/h).
+[Check here.] (https://github.com/basmagamil/uduria_connected_car_bloc)
