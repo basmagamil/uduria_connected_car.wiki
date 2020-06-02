@@ -26,4 +26,4 @@ I’ve implemented this task using two methods: states & stateful widgets and [B
 I had three states: speed, duration1 (from 10 km/h to 30 km/h) and duration2 (from 30 km/h to 10 km/h)
 
 ### 2. With BLoC:
-[Check here.] (https://github.com/basmagamil/uduria_connected_car_bloc)
+[Check here.](https://github.com/basmagamil/uduria_connected_car_bloc)
